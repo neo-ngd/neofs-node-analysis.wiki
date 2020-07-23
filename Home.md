@@ -1,4 +1,4 @@
 Welcome to the neofs-node-analysis wiki!
 
-Morph
+[Morph](./morph)
 Storage
